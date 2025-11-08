@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><?xml-model href="chevaux.xsd"?><chevaux>
+    <catégorie nom="selle" proportion="75%">
+        <cheval nom="Henson">
+            <origine>Baie de Somme</origine>
+            <caractéristiques poids="350" taille="1.50">
+                <robe>Isabelle</robe>
+            </caractéristiques>
+        </cheval>
+        <cheval nom="Corse">
+            <caractéristiques poids="400" taille="1.45">
+                <robe>Noire</robe>
+            </caractéristiques>
+        </cheval>
+        <cheval nom="Barraquand">
+            <origine>Vercors</origine>
+            <caractéristiques poids="450" taille="1.50">
+                <robe>Baie</robe>
+            </caractéristiques>
+        </cheval>
+        <cheval nom="Mérens">
+            <origine>Ariège</origine>
+            <caractéristiques poids="450">
+                <robe>Noire</robe>
+            </caractéristiques>
+        </cheval>
+    </catégorie>
+    <catégorie nom="course" proportion="5%"/>
+    <catégorie nom="trait" proportion="75%">
+        <cheval nom="Breton"><origine>Brittany</origine><caracteristiques poids="70" taille="1.55"><robe>gris</robe></caracteristiques></cheval><cheval nom="Percheron">
+            <origine>Perche</origine>
+            <caractéristiques poids="900" taille="1.65">
+                <robe>Grise</robe>
+                <robe>Noire</robe>
+            </caractéristiques>
+        </cheval>
+        
+        <cheval nom="Boulonnais">
+            <caractéristiques poids="900">
+                <robe>Alezan</robe>
+                <robe>Noire</robe>
+            </caractéristiques>
+        </cheval>
+        <cheval nom="Breton">
+            <caractéristiques poids="750" taille="1.58">
+                <robe>Alezan</robe>
+            </caractéristiques>
+        </cheval>
+    </catégorie>
+    <catégorie nom="poney">
+        <cheval nom="Camargue">
+            <caractéristiques poids="350" taille="1.40">
+                <robe>Gris clair</robe>
+            </caractéristiques>
+        </cheval>
+        <cheval nom="Pottok">
+            <origine>Pays Basque</origine>
+            <caractéristiques poids="400" taille="1.35">
+                <robe>Baie</robe>
+                <robe>Alezan</robe>
+                <robe>Pie</robe>
+                <robe>Noire</robe>
+            </caractéristiques>
+        </cheval>
+    </catégorie>
+</chevaux>

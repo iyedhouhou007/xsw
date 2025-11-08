@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+    <book id="1" genre="fiction">
+        <title>The Little Prince</title>
+        <author>Antoine de Saint-Exupéry</author>
+        <year>1943</year>
+    </book>
+    <book id="2" genre="science">
+        <title>A Brief History of Time</title>
+        <author>Stephen Hawking</author>
+        <year>1988</year>
+    </book>
+    <book id="3" genre="fantasy">
+        <title>Harry Potter and the Philosopher's Stone</title>
+        <author>J.K. Rowling</author>
+        <year>1997</year>
+    </book>
+</library>
